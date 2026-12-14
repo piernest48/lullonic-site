@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Lullonic — Polityka Prywatności / Privacy Policy</title>
+  <style>
+    :root {
+      --bg: #0B1121;
+      --surface: #131B32;
+      --border: #283559;
+      --text: #F1F5F9;
+      --muted: #A3B3CE;
+      --gold: #F3D291;
+      --lavender: #8A8DF1;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      padding: 24px 16px 48px;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+    }
+    main {
+      max-width: 760px;
+      margin: 0 auto;
+    }
+    header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      flex-wrap: wrap;
+      margin-bottom: 24px;
+      padding-bottom: 16px;
+      border-bottom: 1px solid var(--border);
+    }
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+    .brand h1 {
+      margin: 0;
+      font-size: 1.6rem;
+      color: var(--gold);
+    }
+    .lang-links a {
+      color: var(--lavender);
+      text-decoration: none;
+      font-weight: 600;
+      margin-left: 14px;
+    }
+    .lang-links a:hover { text-decoration: underline; }
+    section {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 24px;
+      margin-bottom: 24px;
+    }
+    h2 {
+      margin-top: 0;
+      color: var(--gold);
+      font-size: 1.35rem;
+    }
+    h3 {
+      color: var(--lavender);
+      font-size: 1.05rem;
+      margin-top: 20px;
+      margin-bottom: 6px;
+    }
+    p, li { color: var(--text); }
+    .meta { color: var(--muted); font-size: 0.92rem; }
+    a { color: var(--lavender); }
+    footer {
+      text-align: center;
+      color: var(--muted);
+      font-size: 0.88rem;
+      margin-top: 24px;
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <div class="brand">
+        <h1>Lullonic</h1>
+      </div>
+      <nav class="lang-links" aria-label="Language switch">
+        <a href="index.html">Home</a>
+        <a href="#pl">Polski</a>
+        <a href="#en">English</a>
+        <a href="terms.html">Terms &amp; Refunds</a>
+      </nav>
+    </header>
+
+    <section id="pl">
+      <h2>Polityka Prywatności — Lullonic</h2>
+      <p class="meta">Ostatnia aktualizacja: 2026-12-09</p>
+      <p>
+        <strong>Lullonic</strong> to aplikacja mobilna do białego szumu i miksowania dźwięków otoczenia,
+        zaprojektowana w modelu <strong>offline-first</strong> z pełnym poszanowaniem Twojej prywatności.
+      </p>
+
+      <h3>1. Brak zbierania danych osobowych</h3>
+      <p>
+        Aplikacja Lullonic <strong>nie zbiera, nie gromadzi, nie sprzedaje ani nie udostępnia</strong>
+        żadnych danych osobowych użytkowników. Aplikacja nie wymaga zakładania konta ani logowania,
+        nie wyświetla reklam i nie zawiera żadnych narzędzi analitycznych ani śledzących (SDK).
+      </p>
+
+      <h3>2. Dane przechowywane wyłącznie lokalnie na Twoim urządzeniu</h3>
+      <p>
+        Twoje zapisane miksy dźwięków, ustawienia budzika oraz opcjonalne własne nagrania lub
+        zaimportowane pliki audio (funkcja Premium) są zapisywane wyłącznie lokalnie na Twoim telefonie.
+        Folder z własnymi nagraniami jest dodatkowo wykluczony z automatycznej kopii zapasowej Androida
+        (Google Auto Backup), dzięki czemu nagrania głosu nigdy nie opuszczają urządzenia ani nie trafiają
+        do chmury. Przy zmianie telefonu lub odinstalowaniu aplikacji lokalne nagrania zostają usunięte.
+      </p>
+
+      <h3>3. Uprawnienia systemu Android</h3>
+      <ul>
+        <li><strong>Odtwarzanie w tle (Foreground Service / Media Playback):</strong> służy wyłącznie do ciągłego odtwarzania dźwięków przy wygaszonym ekranie oraz wyświetlania kontrolek odtwarzania.</li>
+        <li><strong>Powiadomienia (POST_NOTIFICATIONS) i Dokładne alarmy (SCHEDULE_EXACT_ALARM):</strong> używane opcjonalnie wyłącznie wtedy, gdy włączysz budzik w wersji Premium.</li>
+        <li><strong>Ustawienia dźwięku (MODIFY_AUDIO_SETTINGS):</strong> używane opcjonalnie przez budzik Premium do płynnego podnoszenia głośności multimediów podczas wybudzania i przywracania poprzedniego poziomu po zatrzymaniu.</li>
+        <li><strong>Mikrofon (RECORD_AUDIO):</strong> uprawnienie proszone wyłącznie w momencie, gdy sam klikniesz „Nagraj dźwięk” (nigdy przy starcie aplikacji). Nagrywanie działa wyłącznie przy otwartym ekranie aplikacji (nigdy w tle), a plik zapisywany jest tylko lokalnie na urządzeniu bez wysyłki na serwery ani do kopii w chmurze.</li>
+        <li><strong>Import plików audio (systemowy selektor Androida):</strong> odbywa się przez bezpieczne okno systemowe Androida bez żadnych uprawnień dostępu do pamięci telefonu — aplikacja odczytuje wyłącznie pojedynczy plik wskazany przez Ciebie.</li>
+      </ul>
+
+      <h3>4. Zakupy w aplikacji (Google Play Billing)</h3>
+      <p>
+        Jednorazowy zakup pakietu <strong>Lullonic Premium (Lifetime)</strong> jest obsługiwany wyłącznie
+        przez oficjalny system płatności Google Play. Twórca aplikacji nie ma dostępu do numerów Twojej
+        karty płatniczej ani danych rozliczeniowych. Przetwarzanie płatności podlega Polityce Prywatności Google.
+      </p>
+
+      <h3>5. Zgłaszanie błędów i propozycji (e-mail)</h3>
+      <p>
+        Jeśli dobrowolnie skorzystasz z funkcji „Zgłoś błąd” lub „Zaproponuj dźwięk lub funkcję”,
+        aplikacja otworzy Twój własny program pocztowy. Wiadomość zostaje wysłana dopiero wtedy,
+        gdy sam klikniesz „Wyślij”. Podany adres e-mail oraz treść wiadomości są używane wyłącznie
+        do odpowiedzi lub poprawy aplikacji.
+      </p>
+
+      <h3>6. Kontakt</h3>
+      <p>
+        W sprawach dotyczących prywatności lub działania aplikacji napisz na adres:
+        <a href="mailto:albinotech@proton.me">albinotech@proton.me</a>.
+      </p>
+    </section>
+
+    <section id="en">
+      <h2>Privacy Policy — Lullonic</h2>
+      <p class="meta">Last updated: 2026-12-09</p>
+      <p>
+        <strong>Lullonic</strong> is an offline-first white noise and ambient sound mixer designed
+        from the ground up to respect your privacy.
+      </p>
+
+      <h3>1. No Personal Data Collection</h3>
+      <p>
+        Lullonic <strong>does not collect, store on external servers, sell, or share</strong> any personal data.
+        The app requires no account or sign-in, displays zero advertisements, and includes zero analytics
+        or tracking SDKs.
+      </p>
+
+      <h3>2. Local On-Device Storage Only</h3>
+      <p>
+        Your custom saved sound mixes, wake-up alarm settings, and optional user-recorded or imported
+        local audio files (Premium) are stored exclusively on your device. The user recordings folder is
+        explicitly excluded from Android Auto Backup so voice recordings never leave your phone or get
+        uploaded to cloud backups. Clearing app data, uninstalling Lullonic, or switching devices removes
+        these local files.
+      </p>
+
+      <h3>3. Android Permissions</h3>
+      <ul>
+        <li><strong>Background Audio Playback (Foreground Service / Media Playback):</strong> used strictly to keep sound mixes playing with the screen off and to show playback controls.</li>
+        <li><strong>Notifications (POST_NOTIFICATIONS) &amp; Exact Alarms (SCHEDULE_EXACT_ALARM):</strong> requested optionally only when you enable the Premium wake-up alarm.</li>
+        <li><strong>Audio Settings (MODIFY_AUDIO_SETTINGS):</strong> used optionally by the Premium alarm to gradually raise media volume on wake-up and restore your previous level when stopped.</li>
+        <li><strong>Microphone (RECORD_AUDIO):</strong> requested only on demand when you explicitly tap “Record sound” (never on app launch). Recording runs strictly while the app screen is open (never in the background), and recordings remain 100% local on-device with cloud backup excluded.</li>
+        <li><strong>Audio File Import (Android System Picker):</strong> uses Android’s Storage Access Framework with zero storage permissions — Lullonic only accesses the single audio file you explicitly select.</li>
+      </ul>
+
+      <h3>4. In-App Purchases (Google Play Billing)</h3>
+      <p>
+        The optional one-time <strong>Lullonic Premium (Lifetime)</strong> unlock is processed exclusively
+        by Google Play Billing. The developer never sees or stores your payment card or billing details.
+        Payment processing is governed by Google’s Privacy Policy.
+      </p>
+
+      <h3>5. Voluntary Bug Reports &amp; Suggestions (Email)</h3>
+      <p>
+        If you voluntarily tap “Report a bug” or “Suggest a sound or feature”, Lullonic opens your own email
+        client with a pre-filled draft. Nothing is transmitted unless you choose to send the email. Any email
+        you send is used solely to fix bugs, improve Lullonic, or reply to your request.
+      </p>
+
+      <h3>6. Contact</h3>
+      <p>
+        For privacy questions or support, please contact:
+        <a href="mailto:albinotech@proton.me">albinotech@proton.me</a>.
+      </p>
+    </section>
+
+    <footer>
+      &copy; 2026 Lullonic
+    </footer>
+  </main>
+</body>
+</html>
