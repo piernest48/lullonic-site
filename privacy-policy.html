@@ -116,25 +116,27 @@
       <p>
         Twoje zapisane miksy dźwięków, ustawienia budzika oraz opcjonalne własne nagrania lub
         zaimportowane pliki audio (funkcja Premium) są zapisywane wyłącznie lokalnie na Twoim telefonie.
-        Folder z własnymi nagraniami jest dodatkowo wykluczony z automatycznej kopii zapasowej Androida
-        (Google Auto Backup), dzięki czemu nagrania głosu nigdy nie opuszczają urządzenia ani nie trafiają
-        do chmury. Przy zmianie telefonu lub odinstalowaniu aplikacji lokalne nagrania zostają usunięte.
+        Folder z własnymi nagraniami jest dodatkowo wykluczony z automatycznej kopii zapasowej w chmurze
+        (Android Auto Backup oraz iCloud Backup na iOS), dzięki czemu nagrania głosu nigdy nie opuszczają
+        urządzenia ani nie trafiają do chmury. Przy zmianie telefonu lub odinstalowaniu aplikacji lokalne
+        nagrania zostają usunięte.
       </p>
 
-      <h3>3. Uprawnienia systemu Android</h3>
+      <h3>3. Uprawnienia systemowe (Android i iOS)</h3>
       <ul>
-        <li><strong>Odtwarzanie w tle (Foreground Service / Media Playback):</strong> służy wyłącznie do ciągłego odtwarzania dźwięków przy wygaszonym ekranie oraz wyświetlania kontrolek odtwarzania.</li>
-        <li><strong>Powiadomienia (POST_NOTIFICATIONS) i Dokładne alarmy (SCHEDULE_EXACT_ALARM):</strong> używane opcjonalnie wyłącznie wtedy, gdy włączysz budzik w wersji Premium.</li>
-        <li><strong>Ustawienia dźwięku (MODIFY_AUDIO_SETTINGS):</strong> używane opcjonalnie przez budzik Premium do płynnego podnoszenia głośności multimediów podczas wybudzania i przywracania poprzedniego poziomu po zatrzymaniu.</li>
-        <li><strong>Mikrofon (RECORD_AUDIO):</strong> uprawnienie proszone wyłącznie w momencie, gdy sam klikniesz „Nagraj dźwięk” (nigdy przy starcie aplikacji). Nagrywanie działa wyłącznie przy otwartym ekranie aplikacji (nigdy w tle), a plik zapisywany jest tylko lokalnie na urządzeniu bez wysyłki na serwery ani do kopii w chmurze.</li>
-        <li><strong>Import plików audio (systemowy selektor Androida):</strong> odbywa się przez bezpieczne okno systemowe Androida bez żadnych uprawnień dostępu do pamięci telefonu — aplikacja odczytuje wyłącznie pojedynczy plik wskazany przez Ciebie.</li>
+        <li><strong>Odtwarzanie w tle (Foreground Service / Background Audio):</strong> służy wyłącznie do ciągłego odtwarzania dźwięków przy wygaszonym ekranie oraz wyświetlania kontrolek odtwarzania.</li>
+        <li><strong>Powiadomienia i dokładne alarmy:</strong> używane opcjonalnie wyłącznie wtedy, gdy włączysz budzik w wersji Premium.</li>
+        <li><strong>Ustawienia dźwięku (Android):</strong> używane opcjonalnie przez budzik Premium do płynnego podnoszenia głośności multimediów podczas wybudzania i przywracania poprzedniego poziomu po zatrzymaniu.</li>
+        <li><strong>Mikrofon:</strong> uprawnienie proszone wyłącznie w momencie, gdy sam klikniesz „Nagraj dźwięk” (nigdy przy starcie aplikacji). Nagrywanie działa wyłącznie przy otwartym ekranie aplikacji (nigdy w tle), a plik zapisywany jest tylko lokalnie na urządzeniu bez wysyłki na serwery ani do kopii w chmurze.</li>
+        <li><strong>Import plików audio (systemowy selektor plików):</strong> odbywa się przez bezpieczne okno systemowe bez uprawnień dostępu do całej pamięci telefonu — aplikacja odczytuje wyłącznie pojedynczy plik wskazany przez Ciebie.</li>
       </ul>
 
-      <h3>4. Zakupy w aplikacji (Google Play Billing)</h3>
+      <h3>4. Zakupy w aplikacji (Google Play i Apple App Store)</h3>
       <p>
         Jednorazowy zakup pakietu <strong>Lullonic Premium (Lifetime)</strong> jest obsługiwany wyłącznie
-        przez oficjalny system płatności Google Play. Twórca aplikacji nie ma dostępu do numerów Twojej
-        karty płatniczej ani danych rozliczeniowych. Przetwarzanie płatności podlega Polityce Prywatności Google.
+        przez oficjalny system płatności sklepu (Google Play lub Apple App Store). Twórca aplikacji nie ma
+        dostępu do numerów Twojej karty płatniczej ani danych rozliczeniowych. Przetwarzanie płatności
+        podlega polityce prywatności odpowiedniego sklepu.
       </p>
 
       <h3>5. Zgłaszanie błędów i propozycji (e-mail)</h3>
@@ -154,7 +156,7 @@
 
     <section id="en">
       <h2>Privacy Policy — Lullonic</h2>
-      <p class="meta">Last updated: 2026-12-09</p>
+      <p class="meta">Last updated: 2026-12-19</p>
       <p>
         <strong>Lullonic</strong> is an offline-first white noise and ambient sound mixer designed
         from the ground up to respect your privacy.
@@ -171,25 +173,26 @@
       <p>
         Your custom saved sound mixes, wake-up alarm settings, and optional user-recorded or imported
         local audio files (Premium) are stored exclusively on your device. The user recordings folder is
-        explicitly excluded from Android Auto Backup so voice recordings never leave your phone or get
-        uploaded to cloud backups. Clearing app data, uninstalling Lullonic, or switching devices removes
-        these local files.
+        explicitly excluded from cloud backups (Android Auto Backup and iOS iCloud Backup) so voice
+        recordings never leave your phone or get uploaded to the cloud. Clearing app data, uninstalling
+        Lullonic, or switching devices removes these local files.
       </p>
 
-      <h3>3. Android Permissions</h3>
+      <h3>3. System Permissions (Android &amp; iOS)</h3>
       <ul>
-        <li><strong>Background Audio Playback (Foreground Service / Media Playback):</strong> used strictly to keep sound mixes playing with the screen off and to show playback controls.</li>
-        <li><strong>Notifications (POST_NOTIFICATIONS) &amp; Exact Alarms (SCHEDULE_EXACT_ALARM):</strong> requested optionally only when you enable the Premium wake-up alarm.</li>
-        <li><strong>Audio Settings (MODIFY_AUDIO_SETTINGS):</strong> used optionally by the Premium alarm to gradually raise media volume on wake-up and restore your previous level when stopped.</li>
-        <li><strong>Microphone (RECORD_AUDIO):</strong> requested only on demand when you explicitly tap “Record sound” (never on app launch). Recording runs strictly while the app screen is open (never in the background), and recordings remain 100% local on-device with cloud backup excluded.</li>
-        <li><strong>Audio File Import (Android System Picker):</strong> uses Android’s Storage Access Framework with zero storage permissions — Lullonic only accesses the single audio file you explicitly select.</li>
+        <li><strong>Background Audio Playback (Foreground Service / Background Audio):</strong> used strictly to keep sound mixes playing with the screen off and to show playback controls.</li>
+        <li><strong>Notifications &amp; Exact Alarms:</strong> requested optionally only when you enable the Premium wake-up alarm.</li>
+        <li><strong>Audio Settings (Android):</strong> used optionally by the Premium alarm to gradually raise media volume on wake-up and restore your previous level when stopped.</li>
+        <li><strong>Microphone:</strong> requested only on demand when you explicitly tap “Record sound” (never on app launch). Recording runs strictly while the app screen is open (never in the background), and recordings remain 100% local on-device with cloud backup excluded.</li>
+        <li><strong>Audio File Import (System File Picker):</strong> uses the native system picker with zero broad storage permissions — Lullonic only accesses the single audio file you explicitly select.</li>
       </ul>
 
-      <h3>4. In-App Purchases (Google Play Billing)</h3>
+      <h3>4. In-App Purchases (Google Play &amp; Apple App Store)</h3>
       <p>
         The optional one-time <strong>Lullonic Premium (Lifetime)</strong> unlock is processed exclusively
-        by Google Play Billing. The developer never sees or stores your payment card or billing details.
-        Payment processing is governed by Google’s Privacy Policy.
+        through the official store billing system (Google Play or Apple App Store). The developer never
+        sees or stores your payment card or billing details. Payment processing is governed by the
+        respective store’s Privacy Policy.
       </p>
 
       <h3>5. Voluntary Bug Reports &amp; Suggestions (Email)</h3>
